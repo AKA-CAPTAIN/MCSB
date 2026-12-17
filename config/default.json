@@ -1,0 +1,118 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 25565,
+    "version": "1.21.11",
+    "auth": "offline",
+    "username": "SurvivalBot"
+  },
+  "servers": {},
+  "owner": {
+    "master": "_biy",
+    "home": null,
+    "maxRadius": 2500
+  },
+  "humanizer": {
+    "enabled": true,
+    "reactionMin": 180,
+    "reactionMax": 340,
+    "aimSpeed": 6,
+    "aimJitter": 0.4,
+    "typoChance": 0.06,
+    "breakEveryMin": 15,
+    "breakEveryMax": 45,
+    "breaksEnabled": true
+  },
+  "movement": {
+    "sprint": true,
+    "sprintPulse": 0.85,
+    "jumpGap": true,
+    "dodgeInCombat": true,
+    "dodgeChance": 0.5,
+    "maxDropDown": 3
+  },
+  "survival": {
+    "autoEat": true,
+    "eatThreshold": 16,
+    "fleeHealth": 8,
+    "engagePlayers": false,
+    "engageMobs": true,
+    "minFoodStock": 6,
+    "woodStock": 16,
+    "shelterAtNight": true,
+    "useBed": true,
+    "maxTaskFailures": 3
+  },
+  "threat": {
+    "weights": {
+      "health": 1.4,
+      "weapon": 1.0,
+      "armor": 0.8,
+      "distance": 0.6,
+      "mobType": 1.2,
+      "numbers": 1.0
+    },
+    "fleeThreshold": 4.5,
+    "engageThreshold": 2.0,
+    "kiteDistance": 5
+  },
+  "emergency": {
+    "mlg": true,
+    "minFallHeight": 10,
+    "lavaEscape": true,
+    "drowning": true,
+    "fire": true,
+    "cooldownMs": 1500
+  },
+  "automation": {
+    "autoSmelt": true,
+    "autoDeposit": true,
+    "autoTorch": true,
+    "autoFish": true,
+    "autoSleep": true,
+    "autoTotem": true,
+    "autoArmor": true,
+    "sortInventory": true,
+    "intervalMs": 5000,
+    "fishWhenIdleMs": 45000,
+    "depositChestRadius": 16,
+    "torchRadius": 12
+  },
+  "commands": {
+    "enabled": true,
+    "prefix": "!",
+    "via": "whisper"
+  },
+  "performance": {
+    "profile": "balanced",
+    "maxMapEntries": 50000,
+    "lagThresholdMs": 80,
+    "minScanIntervalMs": 15000,
+    "maxScanIntervalMs": 180000,
+    "tickBudgetMs": 2
+  },
+  "scan": {
+    "enabled": true,
+    "radius": 24,
+    "step": 4,
+    "intervalMs": 30000,
+    "saveEveryMs": 60000,
+    "baseBlockThreshold": 12,
+    "baseClusterRadius": 10,
+    "dedupeRadius": 48
+  },
+  "explore": {
+    "enabled": true,
+    "waypointDistance": 96,
+    "returnWhenFull": true,
+    "maxExploreRadius": 1200
+  },
+  "logging": {
+    "level": "info",
+    "chatToFile": true,
+    "activityFile": "data/activity.log",
+    "activityMaxBytes": 5000000,
+    "traceIntervalMs": 10000
+  },
+  "stateFile": "data/state.json"
+}
