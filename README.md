@@ -1,35 +1,32 @@
-# MCSB
+# mcsb
 
-A survival bot for Minecraft 1.21.11 built on [mineflayer](https://github.com/PrismarineJS/mineflayer).
+a survival bot for minecraft 1.21.11. it plays alone: gathers, crafts, eats, fights, and maps the world around it.
 
-It plays on its own: chops wood, crafts and upgrades tools, eats when hungry, digs in at night, fights back when attacked, and keeps a map of what it has seen (terrain, ores, villages, and clusters of blocks that look like player bases). Everything is stored in `data/state.json`, so a restart doesn't lose the world model.
-
-It also listens. You can command it with `/msg` using short aliases, type into its terminal while it runs, or open the terminal panel (`npm run tui`) to manage servers, find LAN worlds and switch accounts.
-
-Things I especially care about:
-
-- the terrain scanner adapts its radius when the machine is busy, so it does not fight your other apps for CPU
-- combat is deliberately limited: one target at a time, normal reach, run away when low on health
-- an optional goal mode that tries to actually finish the game: nether portal, fortress, blaze rods, pearls, stronghold, End
-
-You need Node 20+ and a Minecraft server you own (or are allowed to automate on).
-
-## Run
+## run (this)
 
 ```bash
 npm install
 npm run tui
 ```
 
-Headless instead:
+the first line installs the dependencies. the second opens a small terminal panel where you pick a server, an account, and start the bot.
+if you do not want the panel, run it directly:
 
 ```bash
 npm start -- --offline --host 127.0.0.1 --port 25565
-npm start -- --microsoft --host play.example.net
 ```
 
-Flags: `--host`, `--port`, `--username`, `--version auto`, `--offline`, `--microsoft`, `--server <profile>`, `--profile light|balanced|aggressive`.
+you need node 20 or newer and a minecraft server that you own (or that allows bots).
+`--microsoft` logs in with your real account, `--version auto` detects the server version, and `--profile light` saves cpu on weak machines.
 
-## License
+## what it does
 
-MIT, copyright (c) 2026 AKA-CAPTAIN.
+- chops wood, crafts and upgrades tools, mines nearby ores, hunts food
+- eats, shelters at night, and fights back with normal reach
+- saves terrain, ores and base-like places in `data/state.json`
+- takes owner commands through /msg or the terminal panel
+- has an optional goal mode that tries to finish the game (portal, fortress, stronghold, end)
+
+## license
+
+mit, copyright (c) 2026 aka-captain
